@@ -1,0 +1,215 @@
+{
+  "generatedBy": "Lumina SFX v1.5",
+  "generatedAt": "2026-11-27T21:19:51.018Z",
+  "cues": [
+    {
+      "id": "engine-idle",
+      "source": "club-racer-hatchback-pit-lane-idle-loop",
+      "file": "/audio/engine-idle.ogg"
+    },
+    {
+      "id": "engine-power",
+      "source": "club-racer-hatchback-wide-open-exhaust-loop",
+      "file": "/audio/engine-power.ogg"
+    },
+    {
+      "id": "engine-rival",
+      "source": "v10-inspired-gt-wide-open-exhaust-loop",
+      "file": "/audio/engine-rival.ogg"
+    },
+    {
+      "id": "drift-skid",
+      "source": "dry-asphalt-tire-breaks-loose",
+      "file": "/audio/drift-skid.ogg"
+    },
+    {
+      "id": "offroad-skid",
+      "source": "gravel-handbrake-slide-scattering-stones",
+      "file": "/audio/offroad-skid.ogg"
+    },
+    {
+      "id": "drift-charge",
+      "source": "race-gearbox-dog-ring-upshift",
+      "file": "/audio/drift-charge.ogg"
+    },
+    {
+      "id": "boost-mini",
+      "source": "arcade-missile-compact-ignition-snap",
+      "file": "/audio/boost-mini.ogg"
+    },
+    {
+      "id": "boost-super",
+      "source": "arcade-missile-long-bright-thrust-departure",
+      "file": "/audio/boost-super.ogg"
+    },
+    {
+      "id": "boost-pad",
+      "source": "arcade-supersonic-pass-open-air-departure",
+      "file": "/audio/boost-pad.ogg"
+    },
+    {
+      "id": "kart-hop",
+      "source": "basketball-hardwood-single-dribble",
+      "file": "/audio/kart-hop.wav",
+      "credits": [
+        {
+          "title": "Boys shooting hoops on wood floor",
+          "author": "SoundsLikeYukon",
+          "url": "https://freesound.org/people/SoundsLikeYukon/sounds/720961/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "trick-boost",
+      "source": "quest-accepted-chime",
+      "file": "/audio/trick-boost.ogg"
+    },
+    {
+      "id": "token-coin",
+      "source": "coin-pickup-chime",
+      "file": "/audio/token-coin.ogg"
+    },
+    {
+      "id": "item-box",
+      "source": "rune-puzzle-solved",
+      "file": "/audio/item-box.ogg"
+    },
+    {
+      "id": "item-roulette",
+      "source": "settings-slider-knurled-index",
+      "file": "/audio/item-roulette.ogg"
+    },
+    {
+      "id": "item-ready",
+      "source": "quest-completed-chime",
+      "file": "/audio/item-ready.wav",
+      "credits": []
+    },
+    {
+      "id": "rocket-fire",
+      "source": "rocket-launch-whoosh",
+      "file": "/audio/rocket-fire.ogg"
+    },
+    {
+      "id": "radar-lock",
+      "source": "radar-hard-lock-warning-dry-double-burst",
+      "file": "/audio/radar-lock.ogg"
+    },
+    {
+      "id": "shell-fire",
+      "source": "optical-pulse-snap",
+      "file": "/audio/shell-fire.ogg"
+    },
+    {
+      "id": "peel-drop",
+      "source": "menu-item-bounces-out-of-a-slot",
+      "file": "/audio/peel-drop.ogg",
+      "credits": [
+        {
+          "title": "Tapedeck open and closing",
+          "author": "stecman",
+          "url": "https://freesound.org/people/stecman/sounds/376059/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "SWITCH BUTTON PRESSING.wav",
+          "author": "EricsSoundschmiede",
+          "url": "https://freesound.org/people/EricsSoundschmiede/sounds/457411/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "Normal click",
+          "author": "Breviceps",
+          "url": "https://freesound.org/people/Breviceps/sounds/448086/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "shield-on",
+      "source": "ceramic-shield-frame-connects",
+      "file": "/audio/shield-on.ogg"
+    },
+    {
+      "id": "emp-thunder",
+      "source": "close-lightning-thunder",
+      "file": "/audio/emp-thunder.ogg"
+    },
+    {
+      "id": "hit-explosion",
+      "source": "close-alley-explosion-concrete-debris",
+      "file": "/audio/hit-explosion.ogg"
+    },
+    {
+      "id": "hit-confirm",
+      "source": "arcade-kill-confirm-dry-ceramic-stamp",
+      "file": "/audio/hit-confirm.ogg"
+    },
+    {
+      "id": "kart-bump",
+      "source": "car-bumper-bump",
+      "file": "/audio/kart-bump.ogg"
+    },
+    {
+      "id": "countdown-beep",
+      "source": "appliance-timer-warning-single-beep",
+      "file": "/audio/countdown-beep.ogg"
+    },
+    {
+      "id": "countdown-go",
+      "source": "compact-car-horn",
+      "file": "/audio/countdown-go.ogg"
+    },
+    {
+      "id": "lap-chime",
+      "source": "timer-complete-chime",
+      "file": "/audio/lap-chime.ogg"
+    },
+    {
+      "id": "victory-chime",
+      "source": "quest-completed-chime",
+      "file": "/audio/victory-chime.ogg"
+    },
+    {
+      "id": "ambience-sunway",
+      "source": "coastal-walkway-breeze-loop",
+      "file": "/audio/ambience-sunway.ogg"
+    },
+    {
+      "id": "ambience-spaceport",
+      "source": "slow-wind-gusts-loop",
+      "file": "/audio/ambience-spaceport.ogg",
+      "credits": []
+    },
+    {
+      "id": "ui-focus",
+      "source": "settings-focus-felt-tick",
+      "file": "/audio/ui-focus.ogg"
+    },
+    {
+      "id": "ui-select",
+      "source": "menu-selection-firm-downclick",
+      "file": "/audio/ui-select.ogg"
+    },
+    {
+      "id": "ui-confirm",
+      "source": "menu-confirm-spring-detent",
+      "file": "/audio/ui-confirm.ogg"
+    },
+    {
+      "id": "ui-cancel",
+      "source": "menu-cancel-felt-stop",
+      "file": "/audio/ui-cancel.ogg"
+    },
+    {
+      "id": "ui-tab",
+      "source": "settings-tab-walnut-detent",
+      "file": "/audio/ui-tab.ogg"
+    }
+  ]
+}
